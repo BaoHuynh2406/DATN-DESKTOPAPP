@@ -1,0 +1,23 @@
+@import './base.css';
+
+body {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-style: normal;
+}
+
+::-webkit-scrollbar {
+    width: 6px; /* Độ rộng của thanh cuộn dọc */
+    height: 12px; /* Độ cao của thanh cuộn ngang */
+}
+/* Tùy chỉnh phần cuộn của thanh cuộn */
+::-webkit-scrollbar-thumb {
+    background-color: #cdcdcd; /* Màu sắc của phần cuộn */
+    border-radius: 10px; /* Bo tròn các góc của phần cuộn */
+}
+
+/* Tùy chỉnh phần nền của thanh cuộn */
+::-webkit-scrollbar-track {
+    background-color: #917d7d1c; /* Màu nền của thanh cuộn */
+    border-radius: 10px; /* Bo tròn các góc của nền thanh cuộn */
+}

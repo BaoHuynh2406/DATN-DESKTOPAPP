@@ -1,0 +1,42 @@
+.header {
+  background-color: hsl(237, 28%, 24%);
+  margin-bottom:-1.5px;
+  margin-left: -1px;
+  margin-left: -1px;
+}
+
+.search-box {
+  background-color: #fff;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  padding: 0 10px;
+  margin-left: 15px;
+  width: 300px;
+}
+
+.icon-button {
+  margin-left: 8px;
+  color: white; /* Màu biểu tượng trắng */
+}
+
+.tabs-container {
+  display: flex;
+  align-items: center;
+  margin-left: 30px;
+}
+
+.right-section {
+  display: flex;
+  align-items: center; /* Căn giữa dọc */
+  margin-left: auto;
+  gap: 1px; /* Thêm khoảng cách giữa các icon */
+}
+
+
+.divider {
+  width: 1px; /* Độ rộng của gạch dọc */
+  height: 20px; /* Chiều cao của gạch dọc */
+  background-color: #ffffff4c; /* Màu sắc của gạch dọc */
+  margin-left: 5px;
+}

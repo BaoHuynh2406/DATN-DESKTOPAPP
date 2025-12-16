@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+
+<head>
+  <meta charset="UTF-8" />
+  <title>RetailHub POS</title>
+  <!-- https://developer.mozilla.org/en-US/docs/Web/HTTP/CSP -->
+  <meta http-equiv="Content-Security-Policy" content="
+      default-src *; 
+      script-src * 'unsafe-inline'; 
+      style-src * 'unsafe-inline'; 
+      connect-src *; 
+      img-src * data:; 
+      font-src *;
+    ">
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
